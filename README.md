@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./perfil-banner.svg" width="100%" alt="Artur Bruno. Eclipse dourado e neon violeta sobre um fundo escuro.">
+  <img src="./perfil-banner.svg?v=2" width="100%" alt="Artur Bruno. Eclipse dourado e neon violeta sobre um fundo escuro.">
 </p>
 
 <h1 align="center"><em>Artur Bruno</em> 𖣂</h1>
