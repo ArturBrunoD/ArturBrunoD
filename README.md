@@ -42,7 +42,7 @@ Sou técnico em Informática, de Fortaleza. Gosto de entender como as coisas fun
 ## 03 / Atividade e estatísticas
 
 <p align="center">
-  <img src="./perfil-telemetria.svg?v=snake-2" width="100%" alt="Calendário animado com cobrinha, contribuições mensais, meses mais ativos e linguagens dos repositórios públicos.">
+  <img src="./perfil-telemetria.svg?v=graficos-3" width="100%" alt="Contribuições mensais, meses mais ativos e linguagens dos repositórios públicos.">
 </p>
 
 *O painel visual usa dados do GitHub coletados em 16/12/2026. O calendário nativo abaixo continua mostrando a atividade atualizada. O XP e o ranking dos meses são do próprio portfólio, não classificações oficiais do GitHub.*
