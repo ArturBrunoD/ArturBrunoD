@@ -1,51 +1,32 @@
-## Olá! Eu sou o **Artur** 👋
+<p align="center">
+  <img src="./perfil-banner.svg" width="100%" alt="Artur Bruno: portfólio de desenvolvimento. Eclipse escuro com coroa dourada e detalhes violetas.">
+</p>
 
-Olá, me chamo Artur, tenho 18 anos e moro no Brasil.  
-Sou apaixonado por tecnologia, principalmente programação e tudo que envolve desenvolvimento web.
-
-- 💻 Estudante de Informática e Programação
-- 🏋️‍♂️ Gosto de treinar musculação 
-- 🎧 Escutar música me ajuda a focar, relaxar e refletir
-- 🧠 Faço cursos na DIO e Bootcamps com vários certificados
-- ✍️ Também curto desenhar e trabalhar no meu próprio desenvolvimento
-
-Este repositório no GitHub é o meu espaço para compartilhar projetos, experiências de aprendizado e conquistas ao longo da minha jornada.  
-Sinta-se à vontade para explorar e acompanhar meu progresso! 🚀✨
+<h1 align="center">Artur Bruno 𖣂</h1>
+<p align="center"><code>Desenvolvimento web</code> · <code>Técnico em Informática</code> · <code>Fortaleza, CE</code></p>
+<p align="center">
+  <a href="https://github.com/ArturBrunoD?tab=repositories">Repositórios</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/oartur542/">Instagram</a>
+</p>
 
 ---
 
-### 📊 Minhas Estatísticas do GitHub
+## 01 / Sobre mim
 
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=ArturBrunoD&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true"/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArturBrunoD&layout=compact&langs_count=7&theme=radical&hide_border=true"/>
-</div>
+Sou técnico em Informática e gosto de transformar ideias em projetos que dá para usar. Curto tanto montar uma interface quanto entender a lógica por trás dela. Fora do código, gosto de treinar, desenhar e ouvir música.
 
----
+## 02 / Tecnologias
 
-### 🧠 Tecnologias que uso
+`PHP` &nbsp; `Python` &nbsp; `JavaScript` &nbsp; `HTML` &nbsp; `CSS` &nbsp; `MySQL`
 
-<div align="center">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="JS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="PHP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-</div>
+## 03 / Projetos em destaque
+
+| Repositório | O que você encontra |
+| :-- | :-- |
+| [Atividades Complementares](https://github.com/ArturBrunoD/Atividades-Complementares) | 21 exercícios de lógica em PHP desenvolvidos durante o curso Técnico em Informática. |
+| [Assistente Financeiro IA](https://github.com/ArturBrunoD/assistente-financeiro-ia-) | Projeto de assistente financeiro em Python. |
 
 ---
 
-### 📲 Contato
-
-<div align="center">
-  <a href="https://www.instagram.com/oartur542/" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</div>
-
----
-
----
-
-> 💬 “A disciplina vence a motivação. O foco transforma o impossível em realidade.”  
-> 👤 Filho do Deus Vivo. Vivendo, aprendendo e evoluindo a cada linha de código.
+<p align="center"><i>“A disciplina vence a motivação. O foco transforma o impossível em realidade.”</i></p>
+<p align="center"><sub>Filho do Deus Vivo. Vivendo, aprendendo e evoluindo a cada linha de código.</sub></p>
